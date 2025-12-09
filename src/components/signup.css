@@ -1,0 +1,117 @@
+/* ===== General Styles ===== */
+.signup-container {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.signup-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/background.webp") no-repeat center center/cover;
+  filter: blur(8px) brightness(0.7);
+  z-index: -1;
+}
+
+/* ===== Card ===== */
+.signup-card {
+  width: 400px;
+  max-width: 90%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.signup-card:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #caf0f8;
+  margin-bottom: 15px;
+}
+
+/* ===== Form ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transition: 0.2s;
+}
+
+input::placeholder {
+  color: #f1f1f1;
+}
+
+select {
+  color: #333;
+}
+
+input:focus,
+select:focus {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* ===== Button ===== */
+button {
+  background: linear-gradient(90deg, #00b4d8, #0077b6);
+  border: none;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0096c7, #023e8a);
+  transform: translateY(-2px);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .signup-card {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  input, select, button {
+    font-size: 0.9rem;
+  }
+}
